@@ -20,7 +20,8 @@
 - [Перцептрон на C++](https://github.com/qulin-ds/neural-network-cpp) — обучаем одну и ту же сеть градиентным спуском и генетическим алгоритмом.
 - [Машинное обучение](https://github.com/qulin-ds/loan-approval-service) — прогноз одобрения кредита на FastAPI, в [командной версии](https://github.com/l1234-tech/ml-service) я отвечал за ML и интерфейс.
 - [Алгоритмы и структуры данных](https://github.com/qulin-ds/itmo-algorithms) — решения контестов на Python, от очередей и стеков до сортировок.
-- [Базы данных](https://github.com/qulin-ds/itmo-databases) — проектирование базы для танцевальных мероприятий в PostgreSQL.
+- [Базы данных](https://github.com/qulin-ds/itmo-databases) — четыре лабораторные по PostgreSQL, от проектирования схемы до триггеров и планов запросов.
+- [ClickHouse](https://github.com/qulin-ds/itmo-databases/tree/main/clickhouse) — оптимизация запросов на 31 млн сделок, кластер с репликацией и дашборд Grafana.
 - [Python](https://github.com/qulin-ds/pythonf) — лабораторные за первый семестр, [заметки на Django](https://github.com/qulin-ds/django-notes) и [анализ успеваемости](https://github.com/qulin-ds/python-labs).
 
 <details>
@@ -31,3 +32,9 @@
 - [Отчёты по Python](https://github.com/qulin-ds/itmo-portfolio) — сайт на MkDocs с кодом и разборами лабораторных.
 
 </details>
+
+### <img src="./assets/sprout.gif" width="30" height="30" align="absmiddle" alt=""> Активность на GitHub
+
+[![График вкладов qulin-ds за последний месяц](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=qulin-ds&bg_color=00000000&color=8795a8&line=46b69b&point=efa45a&hide_border=true&hide_title=true&area=true&area_color=46b69b)](https://github.com/qulin-ds?tab=overview#year-list)
+
+[История вкладов](https://github.com/qulin-ds?tab=overview#year-list) · [Мои pull requests](https://github.com/pulls?q=is%3Apr+author%3Aqulin-ds+is%3Apublic)
